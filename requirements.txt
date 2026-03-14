@@ -1,0 +1,11 @@
+datasets
+transformers
+trl
+peft
+torch
+matplotlib
+openai
+huggingface_hub
+python-dotenv
+pandas
+accelerate
